@@ -112,7 +112,10 @@ u + .body .gm-diff { background:#000; mix-blend-mode:difference }
        whole card, and body text takes its colour from a text fill, which is not inverted. -->
   <!--[if mso]>
   <style type="text/css">
-  .olt { color:#fff5d8; mso-style-textfill-type:gradient; mso-style-textfill-fill-gradientfill-stoplist:"0 \#FFF5D8 1 100000\,100000 \#FFF5D8 1 100000"; }
+  /* Base colour pure white: if Outlook ignores the text fill and darkens the colour, white
+     comes through as near-white, where cream was darkened to tan. If the text fill is
+     honoured, the cream fill below wins. */
+  .olt { color:#ffffff; mso-style-textfill-type:gradient; mso-style-textfill-fill-gradientfill-stoplist:"0 \#FFF5D8 1 100000\,100000 \#FFF5D8 1 100000"; }
   </style>
   <![endif]-->
  </head>
