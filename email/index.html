@@ -80,7 +80,9 @@ u + .body .gm-diff { background:#000; mix-blend-mode:difference }
    2. Type, gaps and text-image sizes take the phone values from the Stripo export. */
 @media only screen and (max-width:440px) {
   /* The card is full width on phones, so the page background could only show as a strip
-     below the fruit. Transparent: the email visibly ends at the bottom of the garland. */
+     below the fruit. Transparent: the email visibly ends at the bottom of the garland.
+     (The <body> deliberately has no background colour: Outlook copies it onto its own
+     message wrapper, padding included, which showed as a grey bar under the email.) */
   .outer-bg { background-color:transparent!important; background-image:none!important }
   .dsk { display:none!important }
   .mob { display:block!important; width:100%!important; height:auto!important; max-height:none!important }
@@ -114,7 +116,7 @@ u + .body .gm-diff { background:#000; mix-blend-mode:difference }
        colours are flipped too), so the body text keeps its plain cream colour, which stays
        readable in both modes. -->
  </head>
- <body class="body outer-bg" style="width:100%;font-family:arial, 'helvetica neue', helvetica, sans-serif;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;padding:0;Margin:0;background-color:#302F2F">
+ <body class="body" style="width:100%;font-family:arial, 'helvetica neue', helvetica, sans-serif;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;padding:0;Margin:0">
   <span class="mcnPreviewText" style="display:none; font-size:0px; line-height:0px; max-height:0px; max-width:0px; opacity:0; overflow:hidden; visibility:hidden; mso-hide:all;">*|MC_PREVIEW_TEXT|*</span>
   <div class="outer-bg" dir="ltr" lang="en" style="background-color:#302F2F">
    <!--[if gte mso 9]>
