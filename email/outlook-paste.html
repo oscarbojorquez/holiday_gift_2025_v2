@@ -22,10 +22,15 @@
   exactly its width and height attributes (the Stripo side slices are stretched under 1.5% to fit), so
   each row's images share one height and nothing shows between them. Phone mail apps scale the whole
   card down to fit the screen. No <style> block: pasting drops it, so everything is inline.
+
+  Seam backstop: when a client shows the card at a non-100% scale (phones, zoomed views), row edges
+  fall between screen pixels and a hairline of whatever is behind shows through. The table carries
+  the card colour so that hairline is dark purple, not white. Only those hairlines ever show it, so a
+  dark mode recolouring it cannot bring back the lighter-panel problem.
 -->
 </head>
 <body style="margin:0;padding:0">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center" style="width:600px;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;margin:0 auto">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#150928" style="width:600px;background-color:#150928;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;margin:0 auto">
  <tr>
   <td colspan="3" style="padding:0;margin:0;font-size:0;line-height:0;mso-line-height-rule:exactly" valign="top"><img src="https://fcetioh.stripocdn.email/content/guids/CABINET_00a0d6fecd8da9bb60e76471b2620e7f6abd9579eed82ce5074ff3a0ddf4182b/images/hol26_border_d_top.gif" width="600" height="92" alt="" style="display:block;width:600px;height:92px;border:0;outline:none;text-decoration:none"></td>
  </tr>
