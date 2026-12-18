@@ -20,6 +20,9 @@ const T = v => Math.ceil(v * 1.5 - 1e-6) / 1.5;   // round up to a whole pixel a
     // The vines are drawn separately in the paste card; shrink them so the text alone sets each section's height.
     for (const n of ['m_upper_left.gif', 'm_upper_right.gif', 'm_lower_left_v2.gif', 'm_lower_right_v2.gif']) set(by(n), 10, 1);
     for (const i of vis) if (i.src.endsWith('.png')) { const r = i.getBoundingClientRect(); set(i, T(r.width), T(r.height)); }
+    // Keep long signature lines clear of the panel edges (and the vines beside them): they wrap
+    // earlier instead of running edge to edge.
+    document.getElementById('teamOnCard').closest('p').style.setProperty('padding', '0 10px', 'important');
     const c1 = document.querySelector('td.c1');
     c1.style.setProperty('height', T(c1.getBoundingClientRect().height) + 'px', 'important');
     const c2 = [...document.querySelectorAll('td.c2')];
